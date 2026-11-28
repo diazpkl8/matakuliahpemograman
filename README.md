@@ -23,6 +23,7 @@ Aplikasi berbasis web yang dibuat menggunakan framework Laravel untuk memenuhi l
 
 ## Identitas Pembuat
 - Nama: Diaz Fabian Luthfi
+- Nim: 231011400708
 - Program Studi: Teknik Informatika
 - Universitas: Universitas Pamulang
 
