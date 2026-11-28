@@ -8,6 +8,10 @@ use App\Http\Controllers\PerpusAuthController;
 use App\Http\Controllers\NilaiAkademikController;
 use App\Http\Controllers\LaporanController;
 
+Route::get('/tentang', function () {
+    return view('tentang');
+});
+
 // Laporan Mata Kuliah
 Route::get('/laporan-matkul',
     [LaporanController::class, 'indexMatkul']
